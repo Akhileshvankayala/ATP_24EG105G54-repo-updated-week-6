@@ -1,13 +1,17 @@
-function NavBar(){
-    return(
-        <div className="flex justify-between bg-cyan-200 py-3 px-10">
-            <h1>LOGO</h1>
-            <ul className="flex gap-12 px-5">
-                <li>HOME</li>
-                <li>REGISTER</li>
-                <li>LOGIN</li>
-            </ul>
-        </div>
-    )
+/**
+ * NavBar component for navigation.
+ */
+function NavBar() {
+  return (
+    <nav className="bg-gray-800 text-white p-5 flex justify-between items-center shadow-md">
+      <h1 className="text-2xl font-bold">DynamicTable</h1>
+      <ul className="flex gap-6">
+        <li className="hover:text-blue-400 cursor-pointer transition-colors">Home</li>
+        <li className="hover:text-blue-400 cursor-pointer transition-colors">About</li>
+        <li className="hover:text-blue-400 cursor-pointer transition-colors">Contact</li>
+      </ul>
+    </nav>
+  );
 }
+
 export default NavBar;

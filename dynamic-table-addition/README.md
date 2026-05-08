@@ -1,16 +1,21 @@
-# React + Vite
+# Dynamic Table Addition
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project showcases a React application where users can fill out a registration form, and the submitted data is dynamically added to a table on the same page. It uses **React Hook Form** for validation and state management for the table data.
 
-Currently, two official plugins are available:
+## Project Structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **src/App.jsx**: The main component that orchestrates the layout, including the Navbar, main content (FormTask), and Footer.
+- **src/FormTask.jsx**: The core component containing the registration form and the dynamic results table. It includes:
+  - Form validation for username (required, length checks).
+  - Email validation.
+  - Date of birth handling.
+  - Dynamic state updates to the table list.
+- **src/NavBar.jsx**: A clean navigation header.
+- **src/Footer.jsx**: A simple footer with dynamic year display.
+- **Other Demo Files**: The project includes several other components (like `APIDemo`, `Counter`, `UsersList`) which serve as additional learning examples for various React concepts.
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Real-time Updates**: Data appears in the table immediately after a successful form submission.
+- **Form Validation**: Uses `react-hook-form` to provide instant feedback and prevent invalid submissions.
+- **Responsive Design**: Styled with Tailwind CSS for a modern and accessible interface.

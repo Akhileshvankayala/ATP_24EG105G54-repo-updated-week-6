@@ -1,15 +1,14 @@
-function Footer(){
-return(
-    <div className="bg-gray-400 grid grid-cols-2">
-        <div className="mx-30">
-            <h1>teddy</h1>
-            <h1>teddyy@mail.com</h1>
-        </div>
-        <div>
-            <h1>Hyderabad</h1>
-            <h1>+91 99999999</h1>
-        </div>
-    </div>
-)
+/**
+ * Footer component for the bottom of the page.
+ */
+function Footer() {
+  return (
+    <footer className="bg-gray-800 text-white p-8 mt-auto text-center border-t border-gray-700">
+      <p className="text-gray-400">
+        &copy; {new Date().getFullYear()} Dynamic Table Project. All rights reserved.
+      </p>
+    </footer>
+  );
 }
+
 export default Footer;

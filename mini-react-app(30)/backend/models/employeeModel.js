@@ -1,32 +1,45 @@
-import { Schema,model } from "mongoose";
+import { Schema, model } from "mongoose";
 
-const employeeSchema=new Schema({
-    name:{
-        type:String,
-        required:[true,"product id is required"],
+/**
+ * Mongoose schema for the Employee entity.
+ * Defines the structure, data types, and validation rules for employee documents.
+ */
+const employeeSchema = new Schema({
+    // Full name of the employee
+    name: {
+        type: String,
+        required: [true, "Employee name is required"],
     },
-    email:{
-        type:String,
-        required:[true,"email is required"],
-        unique:[true,"email already existed"]
+    // Unique email address for the employee
+    email: {
+        type: String,
+        required: [true, "Email address is required"],
+        unique: [true, "Email address already exists"]
     },
-    mobile:{
-        type:Number,
-        required:[true,"mobile is required"],
-        unique:[true,"mobile already existed"]
+    // Unique mobile number for the employee
+    mobile: {
+        type: Number,
+        required: [true, "Mobile number is required"],
+        unique: [true, "Mobile number already exists"]
     },
-    designation:{
-        type:String,
-        required:[true,"designation is required"]
+    // Job designation/role
+    designation: {
+        type: String,
+        required: [true, "Designation is required"]
     },
-    companyName:{
-     type:String,
-        required:[true,"company name is required"]   
+    // Name of the company the employee belongs to
+    companyName: {
+        type: String,
+        required: [true, "Company name is required"]   
     }
-},{
-    strict:"throw",
-    timestamps:true,
-    versionKey:false
-},);
+}, {
+    // Prevent additional fields from being saved (throws error if present)
+    strict: "throw",
+    // Automatically manage createdAt and updatedAt fields
+    timestamps: true,
+    // Disable the __v version key
+    versionKey: false
+});
 
-export const employeeModel=model("employee",employeeSchema);
+// Create and export the Employee model
+export const employeeModel = model("employee", employeeSchema);
